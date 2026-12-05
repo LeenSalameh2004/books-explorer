@@ -1,0 +1,55 @@
+.message {
+  text-align: center;
+  font-size: 20px;
+}
+ 
+.books-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+ 
+.book-card {
+  text-decoration: none;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+ 
+.book-cover {
+  background-color: #283583;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ 
+.book-cover img {
+  height: 220px;
+}
+ 
+.no-cover {
+  color: white;
+  font-weight: bold;
+}
+ 
+.book-info {
+  background-color: #fffbf0;
+  border-left: 6px solid #ffc107;
+  padding: 15px;
+  text-align: center;
+  min-height: 90px;
+}
+ 
+.book-info h3 {
+  color: #212529;
+  font-size: 16px;
+  margin: 0 0 5px;
+}
+ 
+.book-info p {
+  color: #0d6efd;
+  font-size: 14px;
+  margin: 0;
+}
